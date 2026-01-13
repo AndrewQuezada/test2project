@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Found Items</title>
+    <link rel="stylesheet" href="style3.css"/>
+</head>
+
+<body>
+    <header>
+        <h1>Lost & Found</h1>
+        <div id="admin">
+        <div id="admin">
+            <a id="login" href="index-5.html">Login</a>
+            <img src="images/admin.png" alt="admin" width=40 height="40">
+        </div>
+
+    </header>
+
+    <aside>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index-2.html">Lost Items</a></li>
+                <li><a href="index-3.html">Found Items</a></li>
+                <li><a href="index-4.html">Contact</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <div class="container">
+            <h2>Found Items</h2>
+            <br>
+            <hr>
+            <br>
+
+            <form>
+                <label for="foundItemName">Enter the Found Item</label>
+                <input type="text" id="foundItemName" name="foundItemName" required pattern="[A-Za-z0-9\s]+" placeholder="What is the item?"/> 
+                    <br><br>
+                <label for="itemNumber">Number of Items Found</label>
+                <input type="number" id="itemNumber" name="itemNumber" required placeholder="Enter the number of items you found"/>
+                    <br><br>
+                
+                <button type="submit">Submit</button>
+            </form>
+
+            <h2 id="display1"></h2>
+        </div>
+
+        <div class="container">
+            <h2>Found Item Details</h2>
+            <br>
+            <hr>
+            <br>
+            <form>
+                <label for="foundItemDescription">Description of Found Item</label>
+                <input type="text" id="foundItemDescription" name="foundItemDescription" required pattern="[A-Za-z0-9\s,]+" placeholder="Color, Size, Condition, etc..." />
+                    <br><br>
+                <label for="itemLocation">Item Location</label>
+                <input type="text" id="itemLocation" name="itemLocation" required placeholder="Where was it located? "/>
+                    <br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <a href="mailto:aqueza828@@west-mec.org">Andrew Quezada</a> & 
+            <a href="mailto:kwoods631@west-mec.org">Khristina Woods</a>   All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

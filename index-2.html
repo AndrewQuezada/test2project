@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Items</title>
+    <link rel="stylesheet" href="style2.css"/>
+</head>
+<body>
+
+    <!--The header where the title is and where you can login as an admin-->
+    <header>
+        <h1>Lost & Found</h1>
+        <div id="admin">
+        <a id="login" href="index-5.html">Login</a>
+        <img src="images/admin.png" alt="admin" width=40 height="40">
+        </div>
+
+    </header>
+
+    <aside>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index-2.html">Lost Items</a></li>
+                <li><a href="index-3.html">Found Items</a></li>
+                <li><a href="index-4.html" >Contact</a></li>
+            </ul>
+
+        </nav>
+    </aside>
+
+    <main>
+    <div class="container">
+            <h2>Lost Items</h2>
+            <br/> 
+            <form>
+                <hr/>
+                <label>Enter the Lost Item</label>
+                <input type="text" id="Found Items" required pattern="[A-Za-z]+" placeholder="Enter the item you have lost"/> 
+                <br>
+                <br>
+                <label>Upload an Image</label>
+                <input class="file" type="file"/>
+                <br>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <div class="container">
+            <h2>Lost Item Details</h2>
+                <br/> 
+            <form>
+                <hr/>
+                <label>Decription of Lost Item</label>
+                <input type="text" id="Found Items2" required pattern="[A-Za-z]+" placeholder="Color, Size, Material, ect..."/> 
+                <br/>
+                <br/>
+                <label>Item Location</label>
+                <input type="text" required placeholder="Where did you last have it?" />
+                <br/> 
+                <br/>
+                <br/>
+                <br/>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <br/>
+        <br/>
+        <br/>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <a href="mailto:aqueza828@@west-mec.org">Andrew Quezada</a> & 
+            <a href="mailto:kwoods631@west-mec.org">Khristina Woods</a>   All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
